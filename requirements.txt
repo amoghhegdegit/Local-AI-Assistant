@@ -1,0 +1,10 @@
+customtkinter
+ollama
+mss
+pytesseract
+Pillow
+sounddevice
+soundfile
+faster-whisper
+numpy
+keyboard
